@@ -47,10 +47,10 @@ export function Hero() {
             initial={reduce ? false : { opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, ease: EASE }}
-            className="flex flex-col items-start gap-4"
+            className="flex flex-col items-start gap-3.5"
           >
             <Eyebrow>Inteligência para clínicas de saúde</Eyebrow>
-            <div className="w-full max-w-md overflow-hidden mask-fade-x">
+            <div className="w-full overflow-hidden mask-fade-x">
               <ul className="flex w-max animate-marquee gap-2.5 hover:[animation-play-state:paused]">
                 {[0, 1, 2, 3].flatMap((rep) =>
                   PILLS.map((pill) => (
@@ -71,12 +71,18 @@ export function Hero() {
             initial={reduce ? false : { opacity: 0, y: 28 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.9, delay: 0.12, ease: EASE }}
-            className="mt-7 text-[1.7rem] leading-[1.18] font-semibold tracking-tight text-balance sm:text-4xl sm:leading-[1.15] lg:text-[2.75rem]"
+            className="mt-7 max-w-2xl"
           >
-            <span className="text-brand">
-              Mais vendas, previsibilidade e velocidade de execução
-            </span>{" "}
-            da sua clínica, da recepção ao comercial, da agenda ao relacionamento com o paciente.
+            <span className="block text-[1.7rem] leading-[1.22] font-semibold tracking-tight text-brand sm:text-[2.15rem] sm:leading-[1.1] lg:text-[2.45rem]">
+              Mais vendas, previsibilidade{" "}
+              <br className="hidden sm:block" />
+              e velocidade de execução
+            </span>
+            <span className="mt-5 block max-w-xl text-[0.95rem] leading-[1.5] font-medium text-foreground sm:text-base sm:leading-[1.4] lg:text-lg">
+              da sua clínica, da recepção ao comercial,{" "}
+              <br className="hidden sm:block" />
+              da agenda ao relacionamento com o paciente.
+            </span>
           </motion.h1>
 
           <motion.p
