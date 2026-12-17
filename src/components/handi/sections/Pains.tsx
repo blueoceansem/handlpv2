@@ -114,17 +114,19 @@ function PainRow({ pain, index }: { pain: (typeof PAINS)[number]; index: number 
 export function Pains() {
   return (
     <section className="px-3 sm:px-6">
-      <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[2rem] bg-ink text-ink-foreground sm:rounded-[3rem]">
+      <div className="relative mx-auto max-w-7xl rounded-[2rem] bg-ink text-ink-foreground sm:rounded-[3rem]">
+        {/* Os enfeites ficam num invólucro próprio com recorte: assim o título da
+            coluna esquerda consegue ficar preso durante a rolagem. */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -top-48 -right-48 size-[40rem] rounded-full bg-rings mask-fade-radial opacity-60"
-        />
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -bottom-40 -left-40 size-[30rem] rounded-full bg-primary/10 blur-3xl"
-        />
+          className="pointer-events-none absolute inset-0 overflow-hidden rounded-[2rem] sm:rounded-[3rem]"
+        >
+          <div className="absolute -top-48 -right-48 size-[40rem] rounded-full bg-rings mask-fade-radial opacity-60" />
+          <div className="absolute -bottom-40 -left-40 size-[30rem] rounded-full bg-primary/10 blur-3xl" />
+        </div>
+
         <div className="relative mx-auto grid max-w-6xl gap-10 px-5 py-16 sm:px-10 sm:py-24 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
-          <div className="lg:sticky lg:top-32 lg:self-start">
+          <div className="lg:sticky lg:top-28 lg:self-start">
             <Reveal>
               <h2 className="text-3xl leading-[1.15] font-semibold tracking-tight text-balance sm:text-4xl lg:text-[2.6rem]">
                 Sua clínica <span className="text-primary">perde performance todos os dias</span>{" "}
