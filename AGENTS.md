@@ -28,3 +28,11 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- The landing page is a single route (`src/routes/index.tsx`) composed of section components in `src/components/handi/sections/`; shared pieces (buttons, reveal, tilt, device frame) live in `src/components/handi/ui.tsx`. Why: one page, one place per section.
+- Scroll and entry animation use `motion/react`; WebGL uses plain `three`, imported dynamically inside `useEffect` (never statically). Why: SSR evaluates every static import.
+- Every CTA goes through `CtaButton`/`useLeadDialog`, which opens the step-by-step demo form. Why: one lead path.
+- Demo requests are validated by the shared zod schema in `src/lib/demo-request.ts`, stored server-side in `demo_requests` (no anon access) and followed by `notifyOwner`. Why: leads must never depend on the browser.
+- Product screenshots are CDN assets (`src/assets/*.asset.json`), not repo binaries.

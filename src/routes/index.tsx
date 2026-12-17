@@ -1,23 +1,49 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
+import { LeadDialogProvider } from "@/components/handi/lead-dialog";
+import { Faq } from "@/components/handi/sections/Faq";
+import { Features } from "@/components/handi/sections/Features";
+import { FinalCta } from "@/components/handi/sections/FinalCta";
+import { Footer } from "@/components/handi/sections/Footer";
+import { Header } from "@/components/handi/sections/Header";
+import { Hero } from "@/components/handi/sections/Hero";
+import { Modules } from "@/components/handi/sections/Modules";
+import { Pains } from "@/components/handi/sections/Pains";
+import { Steps } from "@/components/handi/sections/Steps";
+
+const TITLE = "Handi | O cérebro da sua clínica";
+const DESCRIPTION =
+  "A Handi transforma os dados da sua clínica em prioridades e ações claras: mais vendas, previsibilidade e velocidade de execução, sem trocar o sistema que você já usa.";
+
+// No og:image here, so hosting can supply the project's social preview.
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title: TITLE },
+      { name: "description", content: DESCRIPTION },
+      { property: "og:title", content: TITLE },
+      { property: "og:description", content: DESCRIPTION },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
+    <LeadDialogProvider>
+      <Header />
+      <main>
+        <Hero />
+        <Pains />
+        <Features />
+        <Modules />
+        <Steps />
+        <FinalCta />
+        <Faq />
+      </main>
+      <Footer />
+    </LeadDialogProvider>
   );
 }
