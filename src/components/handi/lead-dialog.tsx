@@ -151,7 +151,7 @@ function LeadForm({ onClose }: { onClose: () => void }) {
             className="inline-flex shrink-0 cursor-pointer items-center gap-1.5 rounded-full border border-border bg-card px-3 py-1.5 text-xs font-medium text-foreground transition-colors hover:bg-secondary"
           >
             <ArrowLeft className="size-3.5" />
-            Voltar
+            Volte
           </button>
         ) : null}
         <div
@@ -174,7 +174,7 @@ function LeadForm({ onClose }: { onClose: () => void }) {
           </span>
         ) : null}
         <DialogPrimitive.Close
-          aria-label="Fechar"
+          aria-label="Feche"
           className="grid size-8 shrink-0 cursor-pointer place-items-center rounded-full text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
         >
           <X className="size-4" />
@@ -210,7 +210,7 @@ function LeadForm({ onClose }: { onClose: () => void }) {
                 onClick={onClose}
                 className="mt-7 cursor-pointer rounded-full border border-border bg-card px-5 py-2 text-sm font-medium transition-colors hover:bg-secondary"
               >
-                Fechar
+                Feche
               </button>
             </motion.div>
           ) : (
@@ -262,7 +262,7 @@ function LeadForm({ onClose }: { onClose: () => void }) {
                     invalid={invalid}
                     autoFocus
                   />
-                  <SubmitButton>Continuar</SubmitButton>
+                  <SubmitButton>Continue</SubmitButton>
                 </form>
               ) : null}
 
@@ -310,7 +310,7 @@ function LeadForm({ onClose }: { onClose: () => void }) {
                     </p>
                   ) : null}
                   <SubmitButton pending={mutation.isPending}>
-                    Solicitar minha demonstração
+                    Solicite sua demonstração
                   </SubmitButton>
                 </form>
               ) : null}

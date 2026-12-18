@@ -45,7 +45,7 @@ export function FinalCta() {
               </div>
             </Reveal>
             <Reveal delay={0.15} className="mt-7">
-              <CtaButton>Agendar demo</CtaButton>
+              <CtaButton>Agende uma demo</CtaButton>
             </Reveal>
           </div>
 

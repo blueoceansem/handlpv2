@@ -31,7 +31,7 @@ export function Header() {
             onClick={open}
             className="group inline-flex shrink-0 cursor-pointer items-center gap-2 rounded-full bg-foreground whitespace-nowrap py-1.5 pr-1.5 pl-4 text-xs font-semibold text-background transition-transform hover:-translate-y-0.5 sm:text-sm"
           >
-            Agendar demo
+            Agende uma demo
             <span className="grid size-7 place-items-center rounded-full bg-primary text-primary-foreground sm:size-8">
               <ArrowRight className="size-3.5 transition-transform group-hover:translate-x-0.5" />
             </span>

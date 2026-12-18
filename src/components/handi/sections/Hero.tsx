@@ -100,7 +100,7 @@ export function Hero() {
             transition={{ duration: 0.9, delay: 0.36, ease: EASE }}
             className="mt-8"
           >
-            <CtaButton>Ver a Handi em ação</CtaButton>
+            <CtaButton>Veja a Handi em ação</CtaButton>
           </motion.div>
         </div>
 

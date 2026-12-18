@@ -142,7 +142,7 @@ export function Features() {
                 e coloca sua equipe em ação.
               </p>
               <div className="justify-self-start">
-                <CtaButton>Conhecer a Handi</CtaButton>
+                <CtaButton>Conheça a Handi</CtaButton>
               </div>
             </div>
           </div>
