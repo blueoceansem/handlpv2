@@ -21,7 +21,7 @@ export function Header() {
           initial={{ y: -40, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-          className="mx-auto grid max-w-6xl grid-cols-[minmax(0,1fr)_auto] items-center gap-3 rounded-2xl border border-border bg-background/85 py-2 pr-2 pl-5 shadow-card backdrop-blur-xl sm:pl-7"
+          className="mx-auto grid max-w-6xl grid-cols-[minmax(0,1fr)_auto] items-center gap-3 max-sm:flex max-sm:justify-center max-sm:px-3 rounded-2xl border border-border bg-background/85 py-2 pr-2 pl-5 shadow-card backdrop-blur-xl sm:pl-7"
         >
           <a href="#topo" aria-label="Handi" className="inline-flex min-w-0 items-center">
             <Logo className="h-5 sm:h-6" />

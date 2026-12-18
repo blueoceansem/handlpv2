@@ -44,7 +44,7 @@ export function Steps() {
           {/* line that draws itself with the scroll: vertical on phones, horizontal on desktop */}
           <div
             aria-hidden="true"
-            className="absolute top-0 bottom-0 left-7 w-0.5 rounded-full bg-border lg:hidden"
+            className="absolute top-0 bottom-0 left-7 w-0.5 rounded-full bg-border max-sm:hidden lg:hidden"
           >
             <motion.div
               style={reduce ? {} : { scaleY: p }}
@@ -66,7 +66,7 @@ export function Steps() {
               <li key={step.title} className="min-w-0">
                 <Reveal
                   delay={0.12 * i}
-                  className="grid h-full grid-cols-[auto_minmax(0,1fr)] gap-5 lg:grid-cols-1 lg:grid-rows-[auto_1fr] lg:justify-items-center lg:gap-7"
+                  className="grid h-full grid-cols-[auto_minmax(0,1fr)] gap-5 max-sm:grid-cols-1 max-sm:justify-items-center lg:grid-cols-1 lg:grid-rows-[auto_1fr] lg:justify-items-center lg:gap-7"
                 >
                   <span className="relative grid size-14 shrink-0 place-items-center rounded-full bg-foreground text-lg font-semibold text-background shadow-soft ring-8 ring-background">
                     {i + 1}

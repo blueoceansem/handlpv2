@@ -47,7 +47,7 @@ export function Hero() {
             initial={reduce ? false : { opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, ease: EASE }}
-            className="flex flex-col items-start gap-3.5"
+            className="flex flex-col items-start gap-3.5 max-sm:items-center"
           >
             <Eyebrow>Inteligência para clínicas de saúde</Eyebrow>
             <div className="w-full overflow-hidden mask-fade-x">
@@ -118,13 +118,13 @@ export function Hero() {
           <div aria-hidden="true" className="absolute inset-0 rounded-full bg-rings opacity-60" />
           <Brain3D className="absolute inset-0" />
 
-          <div className="absolute top-[12%] left-0 animate-float rounded-[6px] border border-ink-line bg-ink px-3.5 py-2.5 text-ink-foreground shadow-device sm:px-4 sm:py-3">
+          <div className="absolute top-[12%] left-0 animate-float max-sm:left-1/2 max-sm:-translate-x-1/2 rounded-[6px] border border-ink-line bg-ink px-3.5 py-2.5 text-ink-foreground shadow-device sm:px-4 sm:py-3">
             <p className="text-[0.6rem] font-medium tracking-wider text-ink-muted uppercase">
               Oportunidades abertas
             </p>
             <p className="text-xl font-semibold text-primary sm:text-2xl">148</p>
           </div>
-          <div className="absolute right-0 bottom-[14%] animate-float rounded-[6px] border border-ink-line bg-ink px-3.5 py-2.5 text-ink-foreground shadow-device [animation-delay:-3s] sm:px-4 sm:py-3">
+          <div className="absolute right-0 bottom-[14%] animate-float max-sm:right-1/2 max-sm:translate-x-1/2 rounded-[6px] border border-ink-line bg-ink px-3.5 py-2.5 text-ink-foreground shadow-device [animation-delay:-3s] sm:px-4 sm:py-3">
             <p className="text-[0.6rem] font-medium tracking-wider text-ink-muted uppercase">
               Valor potencial
             </p>

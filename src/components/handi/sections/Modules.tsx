@@ -52,13 +52,13 @@ function ScreenStack({
       <motion.div style={reduce ? {} : { rotateX, rotateY }} className="relative preserve-3d">
         <motion.div
           style={reduce ? {} : { y: backY, z: -60 }}
-          className={cn("w-[86%] opacity-90", flip ? "ml-auto" : "mr-auto")}
+          className={cn("w-[86%] opacity-90 max-sm:mx-auto", flip ? "ml-auto" : "mr-auto")}
         >
           <DeviceFrame src={back} alt={backAlt} />
         </motion.div>
         <motion.div
           style={reduce ? {} : { y: frontY, z: 40 }}
-          className={cn("-mt-[32%] w-[82%]", flip ? "mr-auto" : "ml-auto")}
+          className={cn("-mt-[32%] w-[82%] max-sm:mx-auto", flip ? "mr-auto" : "ml-auto")}
         >
           <DeviceFrame src={front} alt={frontAlt} />
         </motion.div>
@@ -80,7 +80,7 @@ function AgentsDemo() {
           aria-hidden="true"
           className="pointer-events-none absolute -top-32 -right-32 size-80 rounded-full bg-rings mask-fade-radial opacity-60"
         />
-        <div className="relative flex items-center justify-between gap-3">
+        <div className="relative flex items-center justify-between gap-3 max-sm:flex-col">
           <div className="flex items-center gap-3">
             <span className="grid size-10 place-items-center rounded-full bg-brand text-primary-foreground">
               <Mic className="size-4.5 animate-icon-pulse" />
@@ -104,13 +104,13 @@ function AgentsDemo() {
             initial={{ opacity: 0, y: 14, scale: 0.97 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-            className="ml-auto w-fit max-w-[90%] rounded-md rounded-br-sm bg-brand px-5 py-3.5 text-base leading-snug font-medium text-primary-foreground sm:text-lg"
+            className="ml-auto w-fit max-w-[90%] max-sm:mx-auto rounded-md rounded-br-sm bg-brand px-5 py-3.5 text-base leading-snug font-medium text-primary-foreground sm:text-lg"
           >
             {question}
           </motion.div>
           <div
             aria-hidden="true"
-            className="mt-3 flex w-fit items-center gap-1.5 rounded-md rounded-bl-sm bg-ink-soft px-4 py-3.5"
+            className="mt-3 flex w-fit items-center gap-1.5 max-sm:mx-auto rounded-md rounded-bl-sm bg-ink-soft px-4 py-3.5"
           >
             {[0, 1, 2].map((i) => (
               <span
@@ -125,7 +125,7 @@ function AgentsDemo() {
         <p className="relative mt-6 text-xs font-semibold tracking-widest text-ink-muted uppercase">
           Exemplos:
         </p>
-        <ul className="relative mt-3 flex flex-wrap gap-2">
+        <ul className="relative mt-3 flex flex-wrap gap-2 max-sm:justify-center">
           {EXAMPLES.map((example, i) => (
             <li key={example}>
               <button
@@ -133,7 +133,7 @@ function AgentsDemo() {
                 onClick={() => setSelected(i)}
                 aria-pressed={i === selected}
                 className={cn(
-                  "cursor-pointer rounded-2xl border px-3.5 py-2 text-left text-xs leading-snug transition-colors sm:text-sm",
+                  "cursor-pointer rounded-2xl border px-3.5 py-2 text-left text-xs leading-snug max-sm:text-center transition-colors sm:text-sm",
                   i === selected
                     ? "border-primary bg-primary/15 text-ink-foreground"
                     : "border-ink-line bg-ink-soft text-ink-muted hover:border-primary/50 hover:text-ink-foreground",
@@ -169,13 +169,13 @@ function ModuleRow({
   return (
     <div className="grid items-center gap-6 lg:grid-cols-2 lg:gap-16">
       <Reveal className={cn("min-w-0", flip && "lg:order-2")}>
-        <div className="flex items-center gap-4">
+        <div className="flex items-center gap-4 max-sm:justify-center">
           <span className="text-5xl leading-none font-semibold text-brand tabular-nums sm:text-6xl">
             {String(index).padStart(2, "0")}
           </span>
-          <span className="h-px flex-1 bg-border" />
+          <span className="h-px flex-1 bg-border max-sm:hidden" />
         </div>
-        <p className="mt-5 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm font-semibold tracking-wide">
+        <p className="mt-5 flex flex-wrap items-center max-sm:justify-center gap-x-2 gap-y-1 text-sm font-semibold tracking-wide">
           <span className="rounded-full bg-foreground px-3.5 py-1.5 text-background">{name}</span>
           <span aria-hidden="true" className="text-primary">
             ·

@@ -93,7 +93,7 @@ export function Features() {
                     aria-hidden="true"
                     className="absolute -top-16 -right-16 size-40 rounded-full bg-primary-soft opacity-0 blur-2xl transition-opacity duration-500 group-hover:opacity-100"
                   />
-                  <div className="relative flex items-center justify-between">
+                  <div className="relative flex items-center justify-between max-sm:flex-col max-sm:gap-2">
                     <span className="grid size-12 place-items-center rounded-2xl bg-primary-soft text-primary-deep transition-colors duration-300 group-hover:bg-brand group-hover:text-primary-foreground">
                       <f.icon className={`size-5.5 ${f.anim}`} />
                     </span>
@@ -141,7 +141,7 @@ export function Features() {
                 ))}
                 e coloca sua equipe em ação.
               </p>
-              <div className="justify-self-start">
+              <div className="justify-self-start max-sm:justify-self-center">
                 <CtaButton>Conhecer a Handi</CtaButton>
               </div>
             </div>

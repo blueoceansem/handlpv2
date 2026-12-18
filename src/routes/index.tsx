@@ -34,7 +34,7 @@ function Index() {
   return (
     <LeadDialogProvider>
       <Header />
-      <main>
+      <main className="max-sm:text-center">
         <Hero />
         <Pains />
         <Features />

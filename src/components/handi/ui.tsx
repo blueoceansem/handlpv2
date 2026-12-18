@@ -181,7 +181,7 @@ export function DeviceFrame({
         aria-describedby={undefined}
         className="flex max-h-[92dvh] w-[calc(100%-1rem)] max-w-[96rem] flex-col gap-3 rounded-md p-3 sm:w-[calc(100%-3rem)] sm:p-5"
       >
-        <DialogTitle className="pr-8 text-sm leading-snug sm:text-base">{alt}</DialogTitle>
+        <DialogTitle className="pr-8 text-sm leading-snug max-sm:pl-8 max-sm:text-center sm:text-base">{alt}</DialogTitle>
         <div
           className="min-h-0 flex-1 touch-auto overflow-auto rounded-sm bg-ink"
           tabIndex={0}
@@ -198,7 +198,7 @@ export function DeviceFrame({
           type="button"
           aria-pressed={zoomed}
           onClick={() => setZoomed(!zoomed)}
-          className="min-h-11 self-start rounded-full bg-foreground px-4 text-sm font-semibold text-background focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+          className="min-h-11 self-start max-sm:self-center rounded-full bg-foreground px-4 text-sm font-semibold text-background focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
         >
           {zoomed ? "Ajustar à janela" : "Ampliar detalhes"}
         </button>
