@@ -269,7 +269,7 @@ export function Modules() {
         </div>
 
         <Reveal className="mt-14 flex justify-center sm:mt-20">
-          <CtaButton>Conhecer a Handi</CtaButton>
+          <CtaButton>Conheça a Handi</CtaButton>
         </Reveal>
       </div>
     </section>

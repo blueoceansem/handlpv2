@@ -89,7 +89,7 @@ export function Steps() {
         </div>
 
         <Reveal className="mt-12 flex justify-center sm:mt-16">
-          <CtaButton>Agendar demo</CtaButton>
+          <CtaButton>Agende sua demo</CtaButton>
         </Reveal>
       </div>
     </section>

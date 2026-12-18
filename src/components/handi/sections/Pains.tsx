@@ -134,7 +134,7 @@ export function Pains() {
               </h2>
             </Reveal>
             <Reveal delay={0.15} className="mt-8 hidden lg:block">
-              <CtaButton variant="brand">Ver onde agir</CtaButton>
+              <CtaButton variant="brand">Descubra onde agir</CtaButton>
             </Reveal>
           </div>
 
@@ -145,7 +145,7 @@ export function Pains() {
           </ul>
 
           <Reveal className="lg:hidden">
-            <CtaButton variant="brand">Ver onde agir</CtaButton>
+            <CtaButton variant="brand">Descubra onde agir</CtaButton>
           </Reveal>
         </div>
       </div>
