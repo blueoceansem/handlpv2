@@ -79,7 +79,7 @@ export function Hero() {
               e velocidade de execução
             </span>
             <span className="mt-5 block max-w-xl text-[0.95rem] leading-[1.5] font-medium text-foreground sm:text-base sm:leading-[1.4] lg:text-lg">
-              da sua clínica, da recepção ao comercial,{" "}
+              na sua clínica, da recepção ao comercial,{" "}
               <br className="hidden sm:block" />
               da agenda ao relacionamento com o paciente.
             </span>
