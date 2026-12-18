@@ -136,7 +136,7 @@ export function Features() {
                         {verb}
                       </motion.span>
                       {i < VERBS.length - 1 ? "," : null}
-                    </span>{i < VERBS.length - 1 ? " " : "\u00a0\n"}
+                    </span>{i < VERBS.length - 1 ? " " : "\u00a0\u00a0\n"}
                   </Fragment>
                 ))}
                 e coloca sua equipe em ação.
