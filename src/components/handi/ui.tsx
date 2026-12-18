@@ -1,4 +1,4 @@
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Maximize2 } from "lucide-react";
 import {
   motion,
   useMotionValue,
@@ -7,7 +7,9 @@ import {
   useTransform,
   type HTMLMotionProps,
 } from "motion/react";
-import type { PointerEvent, ReactNode } from "react";
+import { useState, type PointerEvent, type ReactNode } from "react";
+
+import { Dialog, DialogContent, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 
 import { cn } from "@/lib/utils";
 import { useLeadDialog } from "./lead-dialog";
@@ -144,28 +146,63 @@ export function DeviceFrame({
   className?: string;
   eager?: boolean;
 }) {
+  const [zoomed, setZoomed] = useState(false);
+
   return (
-    <div
-      className={cn(
-        "overflow-hidden rounded-md border border-ink-line bg-ink p-1.5 shadow-device sm:p-2",
-        className,
-      )}
-    >
-      <div className="flex items-center gap-1.5 px-2 pt-1 pb-2 sm:px-3 sm:pb-2.5">
-        <span className="size-2 rounded-full bg-primary sm:size-2.5" />
-        <span className="size-2 rounded-full bg-ink-foreground/25 sm:size-2.5" />
-        <span className="size-2 rounded-full bg-ink-foreground/25 sm:size-2.5" />
-      </div>
-      <img
-        src={src}
-        alt={alt}
-        width={1600}
-        height={773}
-        loading={eager ? "eager" : "lazy"}
-        fetchPriority={eager ? "high" : "auto"}
-        decoding="async"
-        className="block w-full rounded-sm"
-      />
-    </div>
+    <Dialog onOpenChange={(open) => { if (!open) setZoomed(false); }}>
+      <DialogTrigger asChild>
+        <button
+          type="button"
+          aria-label={`Ampliar: ${alt}`}
+          className={cn(
+            "block w-full cursor-zoom-in overflow-hidden rounded-md border border-ink-line bg-ink p-1.5 text-left shadow-device focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary sm:p-2",
+            className,
+          )}
+        >
+          <span className="flex items-center gap-1.5 px-2 pt-1 pb-2 sm:px-3 sm:pb-2.5" aria-hidden>
+            <span className="size-2 rounded-full bg-primary sm:size-2.5" />
+            <span className="size-2 rounded-full bg-ink-foreground/25 sm:size-2.5" />
+            <span className="size-2 rounded-full bg-ink-foreground/25 sm:size-2.5" />
+            <Maximize2 className="ml-auto size-3.5 text-ink-foreground/80" />
+          </span>
+          <img
+            src={src}
+            alt=""
+            width={1600}
+            height={773}
+            loading={eager ? "eager" : "lazy"}
+            fetchPriority={eager ? "high" : "auto"}
+            decoding="async"
+            className="block w-full rounded-sm"
+          />
+        </button>
+      </DialogTrigger>
+      <DialogContent
+        aria-describedby={undefined}
+        className="flex max-h-[92dvh] w-[calc(100%-1rem)] max-w-[96rem] flex-col gap-3 rounded-md p-3 sm:w-[calc(100%-3rem)] sm:p-5"
+      >
+        <DialogTitle className="pr-8 text-sm leading-snug sm:text-base">{alt}</DialogTitle>
+        <div
+          className="min-h-0 flex-1 touch-auto overflow-auto rounded-sm bg-ink"
+          tabIndex={0}
+          role="region"
+          aria-label="Imagem da tela do sistema"
+        >
+          <img
+            src={src}
+            alt={alt}
+            className={zoomed ? "block h-auto w-[200%] min-w-[52rem] max-w-none" : "mx-auto block max-h-[72dvh] w-full object-contain"}
+          />
+        </div>
+        <button
+          type="button"
+          aria-pressed={zoomed}
+          onClick={() => setZoomed(!zoomed)}
+          className="min-h-11 self-start rounded-full bg-foreground px-4 text-sm font-semibold text-background focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+        >
+          {zoomed ? "Ajustar à janela" : "Ampliar detalhes"}
+        </button>
+      </DialogContent>
+    </Dialog>
   );
 }
