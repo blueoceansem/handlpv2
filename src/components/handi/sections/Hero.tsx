@@ -71,7 +71,7 @@ export function Hero() {
             initial={reduce ? false : { opacity: 0, y: 28 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.9, delay: 0.12, ease: EASE }}
-            className="mt-7 max-w-2xl"
+            className="mt-7 max-w-2xl max-sm:mx-auto max-sm:text-center"
           >
             <span className="block text-[1.7rem] leading-[1.22] font-semibold tracking-tight text-brand sm:text-[2.15rem] sm:leading-[1.1] lg:text-[2.45rem]">
               Mais vendas, previsibilidade{" "}
@@ -87,7 +87,7 @@ export function Hero() {
             initial={reduce ? false : { opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.9, delay: 0.24, ease: EASE }}
-            className="mt-5 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg"
+            className="mt-5 max-w-xl max-sm:mx-auto max-sm:max-w-[38ch] max-sm:text-center text-base leading-relaxed text-muted-foreground sm:text-lg"
           >
             A Handi transforma os dados da sua empresa em prioridades e ações claras: o que mudou, o
             que merece atenção, quem deve agir e o que fazer agora. Sem trocar o sistema que você já

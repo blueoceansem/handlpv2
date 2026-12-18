@@ -128,7 +128,7 @@ export function Pains() {
         <div className="relative mx-auto grid max-w-6xl gap-10 px-5 py-16 sm:px-10 sm:py-24 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
           <div className="lg:sticky lg:top-28 lg:self-start">
             <Reveal>
-              <h2 className="text-3xl leading-[1.15] font-semibold tracking-tight text-balance sm:text-4xl lg:text-[2.6rem]">
+              <h2 className="max-sm:mx-auto max-sm:max-w-[28ch] max-sm:text-center text-3xl leading-[1.15] font-semibold tracking-tight text-balance sm:text-4xl lg:text-[2.6rem]">
                 Sua clínica <span className="text-primary">perde performance todos os dias</span>{" "}
                 onde você não consegue acompanhar ao mesmo tempo
               </h2>

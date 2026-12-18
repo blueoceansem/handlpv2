@@ -79,7 +79,7 @@ export function Features() {
       />
       <div className="relative mx-auto max-w-6xl px-5 sm:px-8">
         <Reveal className="mx-auto max-w-2xl text-center">
-          <h2 className="text-3xl leading-tight font-semibold tracking-tight text-balance sm:text-4xl lg:text-5xl">
+          <h2 className="max-sm:mx-auto max-sm:max-w-[28ch] max-sm:text-center text-3xl leading-tight font-semibold tracking-tight text-balance sm:text-4xl lg:text-5xl">
             O que a Handi faz <span className="text-brand">na sua clínica</span>
           </h2>
         </Reveal>

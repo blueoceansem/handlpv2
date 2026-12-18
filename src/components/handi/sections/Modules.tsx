@@ -197,10 +197,10 @@ export function Modules() {
     <section className="relative overflow-hidden bg-soft-band py-20 sm:py-28">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <Reveal className="mx-auto max-w-3xl text-center">
-          <h2 className="text-3xl leading-tight font-semibold tracking-tight text-balance sm:text-4xl lg:text-5xl">
+          <h2 className="max-sm:mx-auto max-sm:max-w-[28ch] max-sm:text-center text-3xl leading-tight font-semibold tracking-tight text-balance sm:text-4xl lg:text-5xl">
             A Handi trabalha pela sua operação <span className="text-brand">todos os dias</span>
           </h2>
-          <p className="mx-auto mt-5 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">
+          <p className="mx-auto mt-5 max-w-xl max-sm:max-w-[38ch] max-sm:text-center text-base leading-relaxed text-muted-foreground sm:text-lg">
             Quatro módulos integrados que monitoram, investigam e colocam sua equipe em ação
           </p>
         </Reveal>

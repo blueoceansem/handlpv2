@@ -34,11 +34,11 @@ export function FinalCta() {
           <div className="min-w-0">
             <Reveal>
               <div className="rounded-[6px] bg-ink p-6 text-ink-foreground shadow-device sm:p-9">
-                <h2 className="text-3xl leading-[1.15] font-semibold tracking-tight text-balance sm:text-4xl lg:text-[2.6rem]">
+                <h2 className="max-sm:mx-auto max-sm:max-w-[28ch] max-sm:text-center text-3xl leading-[1.15] font-semibold tracking-tight text-balance sm:text-4xl lg:text-[2.6rem]">
                   <span className="text-primary">Veja a Handi funcionando</span> em uma clínica como
                   a sua
                 </h2>
-                <p className="mt-4 text-base leading-relaxed text-ink-muted sm:text-lg">
+                <p className="mt-4 text-base leading-relaxed text-ink-muted max-sm:mx-auto max-sm:max-w-[38ch] max-sm:text-center sm:text-lg">
                   Responda algumas perguntas rápidas e nossa equipe chama você no WhatsApp para
                   marcar a demonstração.
                 </p>
