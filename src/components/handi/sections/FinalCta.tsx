@@ -19,7 +19,7 @@ export function FinalCta() {
     <section className="px-3 sm:px-6">
       <div
         ref={ref}
-        className="relative mx-auto max-w-7xl overflow-hidden rounded-2xl bg-brand text-primary-foreground shadow-soft sm:rounded-3xl"
+        className="relative mx-auto max-w-7xl overflow-hidden rounded-md bg-brand text-primary-foreground shadow-soft"
       >
         <div
           aria-hidden="true"
@@ -33,7 +33,7 @@ export function FinalCta() {
         <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-5 py-14 sm:px-10 sm:py-20 lg:grid-cols-[1fr_0.95fr] lg:gap-8">
           <div className="min-w-0">
             <Reveal>
-              <div className="rounded-xl bg-ink p-6 text-ink-foreground shadow-device sm:rounded-2xl sm:p-9">
+              <div className="rounded-[6px] bg-ink p-6 text-ink-foreground shadow-device sm:p-9">
                 <h2 className="text-3xl leading-[1.15] font-semibold tracking-tight text-balance sm:text-4xl lg:text-[2.6rem]">
                   <span className="text-primary">Veja a Handi funcionando</span> em uma clínica como
                   a sua

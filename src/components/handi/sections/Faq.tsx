@@ -50,7 +50,7 @@ export function Faq() {
             <Reveal key={item.q} delay={0.05 * i}>
               <AccordionItem
                 value={`faq-${i}`}
-                className="group rounded-lg border border-border bg-card px-5 shadow-card transition-colors data-[state=open]:border-primary/50 sm:px-7"
+                className="group rounded-[6px] border border-border bg-card px-5 shadow-card transition-colors data-[state=open]:border-primary/50 sm:px-7"
               >
                 <AccordionPrimitive.Header>
                   <AccordionPrimitive.Trigger className="grid w-full cursor-pointer grid-cols-[minmax(0,1fr)_auto] items-center gap-4 py-5 text-left text-base font-semibold tracking-tight sm:text-lg">

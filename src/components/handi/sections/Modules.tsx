@@ -75,7 +75,7 @@ function AgentsDemo() {
   return (
     <div className="relative py-6 sm:py-10">
       <div aria-hidden="true" className="absolute inset-[8%] rounded-full bg-primary-soft blur-3xl" />
-      <div className="relative overflow-hidden rounded-2xl border border-ink-line bg-ink p-5 text-ink-foreground shadow-device sm:p-7">
+      <div className="relative overflow-hidden rounded-md border border-ink-line bg-ink p-5 text-ink-foreground shadow-device sm:p-7">
         <div
           aria-hidden="true"
           className="pointer-events-none absolute -top-32 -right-32 size-80 rounded-full bg-rings mask-fade-radial opacity-60"
@@ -104,13 +104,13 @@ function AgentsDemo() {
             initial={{ opacity: 0, y: 14, scale: 0.97 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-            className="ml-auto w-fit max-w-[90%] rounded-3xl rounded-br-md bg-brand px-5 py-3.5 text-base leading-snug font-medium text-primary-foreground sm:text-lg"
+            className="ml-auto w-fit max-w-[90%] rounded-md rounded-br-sm bg-brand px-5 py-3.5 text-base leading-snug font-medium text-primary-foreground sm:text-lg"
           >
             {question}
           </motion.div>
           <div
             aria-hidden="true"
-            className="mt-3 flex w-fit items-center gap-1.5 rounded-3xl rounded-bl-md bg-ink-soft px-4 py-3.5"
+            className="mt-3 flex w-fit items-center gap-1.5 rounded-md rounded-bl-sm bg-ink-soft px-4 py-3.5"
           >
             {[0, 1, 2].map((i) => (
               <span

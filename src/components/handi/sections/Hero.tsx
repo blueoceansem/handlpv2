@@ -77,11 +77,9 @@ export function Hero() {
               Mais vendas, previsibilidade{" "}
               <br className="hidden sm:block" />
               e velocidade de execução
-            </span>
-            <span className="mt-5 block max-w-xl text-[0.95rem] leading-[1.5] font-medium text-foreground sm:text-base sm:leading-[1.4] lg:text-lg">
-              na sua clínica, da recepção ao comercial,{" "}
-              <br className="hidden sm:block" />
-              da agenda ao relacionamento com o paciente.
+            </span>{" "}
+            <span className="mt-1 block max-w-xl text-[0.95rem] leading-[1.5] font-medium text-foreground sm:text-base sm:leading-[1.4] lg:text-lg">
+              na sua clínica, da recepção ao comercial, da agenda ao relacionamento com o paciente.
             </span>
           </motion.h1>
 
@@ -120,13 +118,13 @@ export function Hero() {
           <div aria-hidden="true" className="absolute inset-0 rounded-full bg-rings opacity-60" />
           <Brain3D className="absolute inset-0" />
 
-          <div className="absolute top-[12%] left-0 animate-float rounded-2xl border border-ink-line bg-ink px-3.5 py-2.5 text-ink-foreground shadow-device sm:px-4 sm:py-3">
+          <div className="absolute top-[12%] left-0 animate-float rounded-[6px] border border-ink-line bg-ink px-3.5 py-2.5 text-ink-foreground shadow-device sm:px-4 sm:py-3">
             <p className="text-[0.6rem] font-medium tracking-wider text-ink-muted uppercase">
               Oportunidades abertas
             </p>
             <p className="text-xl font-semibold text-primary sm:text-2xl">148</p>
           </div>
-          <div className="absolute right-0 bottom-[14%] animate-float rounded-2xl border border-ink-line bg-ink px-3.5 py-2.5 text-ink-foreground shadow-device [animation-delay:-3s] sm:px-4 sm:py-3">
+          <div className="absolute right-0 bottom-[14%] animate-float rounded-[6px] border border-ink-line bg-ink px-3.5 py-2.5 text-ink-foreground shadow-device [animation-delay:-3s] sm:px-4 sm:py-3">
             <p className="text-[0.6rem] font-medium tracking-wider text-ink-muted uppercase">
               Valor potencial
             </p>
@@ -152,7 +150,7 @@ export function Hero() {
           />
           <motion.div
             style={reduce ? {} : { x: chipA }}
-            className="absolute top-[18%] -left-2 hidden rounded-lg border border-border bg-card px-4 py-3 shadow-device sm:block lg:-left-10"
+            className="absolute top-[18%] -left-2 hidden rounded-[6px] border border-border bg-card px-4 py-3 shadow-device sm:block lg:-left-10"
           >
             <p className="text-[0.65rem] font-semibold tracking-wider text-muted-foreground uppercase">
               Prioridade
@@ -161,7 +159,7 @@ export function Hero() {
           </motion.div>
           <motion.div
             style={reduce ? {} : { x: chipB }}
-            className="absolute -right-2 bottom-[16%] hidden rounded-lg border border-border bg-card px-4 py-3 shadow-device sm:block lg:-right-10"
+            className="absolute -right-2 bottom-[16%] hidden rounded-[6px] border border-border bg-card px-4 py-3 shadow-device sm:block lg:-right-10"
           >
             <p className="text-[0.65rem] font-semibold tracking-wider text-muted-foreground uppercase">
               No-show sem remarcação

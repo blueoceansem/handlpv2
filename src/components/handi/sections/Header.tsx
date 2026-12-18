@@ -29,7 +29,7 @@ export function Header() {
           <button
             type="button"
             onClick={open}
-            className="group inline-flex shrink-0 cursor-pointer items-center gap-2 rounded-lg bg-foreground whitespace-nowrap py-1.5 pr-1.5 pl-4 text-xs font-semibold text-background transition-transform hover:-translate-y-0.5 sm:text-sm"
+            className="group inline-flex shrink-0 cursor-pointer items-center gap-2 rounded-full bg-foreground whitespace-nowrap py-1.5 pr-1.5 pl-4 text-xs font-semibold text-background transition-transform hover:-translate-y-0.5 sm:text-sm"
           >
             Agendar demo
             <span className="grid size-7 place-items-center rounded-full bg-primary text-primary-foreground sm:size-8">

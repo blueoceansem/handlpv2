@@ -88,7 +88,7 @@ export function Features() {
           {FEATURES.map((f, i) => (
             <Reveal key={f.title} delay={0.06 * (i % 4)} className="h-full">
               <TiltCard className="h-full">
-                <article className="group relative flex h-full flex-col overflow-hidden rounded-lg border border-border bg-card p-6 shadow-card transition-colors duration-300 hover:border-primary/60">
+                <article className="group relative flex h-full flex-col overflow-hidden rounded-[6px] border border-border bg-card p-6 shadow-card transition-colors duration-300 hover:border-primary/60">
                   <span
                     aria-hidden="true"
                     className="absolute -top-16 -right-16 size-40 rounded-full bg-primary-soft opacity-0 blur-2xl transition-opacity duration-500 group-hover:opacity-100"
@@ -114,7 +114,7 @@ export function Features() {
         </div>
 
         <Reveal className="mt-10 sm:mt-14">
-          <div className="relative overflow-hidden rounded-xl bg-brand px-6 py-10 text-primary-foreground shadow-soft sm:rounded-2xl sm:px-12 sm:py-14">
+          <div className="relative overflow-hidden rounded-md bg-brand px-6 py-10 text-primary-foreground shadow-soft sm:px-12 sm:py-14">
             <div
               aria-hidden="true"
               style={{ ["--rings-color" as string]: "var(--background)", ["--rings-x" as string]: "100%", ["--rings-y" as string]: "0%" }}
