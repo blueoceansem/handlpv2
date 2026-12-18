@@ -72,7 +72,7 @@ export function Steps() {
                     {i + 1}
                   </span>
                   <TiltCard className="h-full w-full">
-                    <div className="h-full rounded-2xl border border-border bg-card p-6 shadow-card lg:p-7 lg:text-center">
+                    <div className="h-full rounded-sm border border-border bg-card p-6 shadow-card lg:p-7 lg:text-center">
                       <span className="inline-grid size-12 place-items-center rounded-2xl bg-primary-soft text-primary-deep">
                         <step.icon className={`size-5.5 ${step.anim}`} />
                       </span>

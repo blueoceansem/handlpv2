@@ -73,7 +73,7 @@ function PainRow({ pain, index }: { pain: (typeof PAINS)[number]; index: number 
       viewport={{ once: true, margin: "0px 0px -10% 0px" }}
       transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
       className={cn(
-        "group relative grid grid-cols-[auto_minmax(0,1fr)] gap-4 rounded-xl border p-4 transition-all duration-500 sm:gap-5 sm:p-5",
+        "group relative grid grid-cols-[auto_minmax(0,1fr)] gap-4 rounded-md border p-4 transition-all duration-500 sm:gap-5 sm:p-5",
         lit
           ? "border-primary/50 bg-ink-soft shadow-soft"
           : "border-ink-line bg-ink-soft/40 hover:border-primary/40",
