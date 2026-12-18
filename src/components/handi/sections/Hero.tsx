@@ -102,7 +102,7 @@ export function Hero() {
             transition={{ duration: 0.9, delay: 0.36, ease: EASE }}
             className="mt-8"
           >
-            <CtaButton>Quero ver a Handi na minha operação.</CtaButton>
+            <CtaButton>Ver a Handi em ação</CtaButton>
           </motion.div>
         </div>
 
@@ -152,7 +152,7 @@ export function Hero() {
           />
           <motion.div
             style={reduce ? {} : { x: chipA }}
-            className="absolute top-[18%] -left-2 hidden rounded-2xl border border-border bg-card px-4 py-3 shadow-device sm:block lg:-left-10"
+            className="absolute top-[18%] -left-2 hidden rounded-lg border border-border bg-card px-4 py-3 shadow-device sm:block lg:-left-10"
           >
             <p className="text-[0.65rem] font-semibold tracking-wider text-muted-foreground uppercase">
               Prioridade
@@ -161,7 +161,7 @@ export function Hero() {
           </motion.div>
           <motion.div
             style={reduce ? {} : { x: chipB }}
-            className="absolute -right-2 bottom-[16%] hidden rounded-2xl border border-border bg-card px-4 py-3 shadow-device sm:block lg:-right-10"
+            className="absolute -right-2 bottom-[16%] hidden rounded-lg border border-border bg-card px-4 py-3 shadow-device sm:block lg:-right-10"
           >
             <p className="text-[0.65rem] font-semibold tracking-wider text-muted-foreground uppercase">
               No-show sem remarcação

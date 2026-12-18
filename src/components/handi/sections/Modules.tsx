@@ -75,7 +75,7 @@ function AgentsDemo() {
   return (
     <div className="relative py-6 sm:py-10">
       <div aria-hidden="true" className="absolute inset-[8%] rounded-full bg-primary-soft blur-3xl" />
-      <div className="relative overflow-hidden rounded-[2rem] border border-ink-line bg-ink p-5 text-ink-foreground shadow-device sm:p-7">
+      <div className="relative overflow-hidden rounded-2xl border border-ink-line bg-ink p-5 text-ink-foreground shadow-device sm:p-7">
         <div
           aria-hidden="true"
           className="pointer-events-none absolute -top-32 -right-32 size-80 rounded-full bg-rings mask-fade-radial opacity-60"
@@ -269,7 +269,7 @@ export function Modules() {
         </div>
 
         <Reveal className="mt-14 flex justify-center sm:mt-20">
-          <CtaButton>Veja o cérebro da Handi na sua clínica</CtaButton>
+          <CtaButton>Conhecer a Handi</CtaButton>
         </Reveal>
       </div>
     </section>

@@ -37,7 +37,7 @@ export function Reveal({
   );
 }
 
-/** The brand's pill button with a sliding arrow. Every one opens the demo request popup. */
+/** The brand's demo button with a sliding arrow. Every one opens the demo request popup. */
 export function CtaButton({
   children,
   variant = "ink",
@@ -53,7 +53,7 @@ export function CtaButton({
       type="button"
       onClick={open}
       className={cn(
-        "group relative inline-flex max-w-full cursor-pointer items-center gap-3 rounded-full py-2 pr-2 pl-6 text-left text-sm font-semibold transition-all duration-300 hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary active:translate-y-0 sm:text-base",
+        "group relative inline-flex max-w-full cursor-pointer items-center gap-2 rounded-xl py-2 pr-2 pl-4 text-left whitespace-nowrap sm:gap-3 sm:pl-6 text-sm font-semibold transition-all duration-300 hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary active:translate-y-0 sm:text-base",
         variant === "ink" && "bg-foreground text-background shadow-soft hover:shadow-device",
         variant === "brand" && "bg-brand text-primary-foreground shadow-soft",
         variant === "light" && "bg-background text-foreground shadow-soft",
@@ -63,7 +63,7 @@ export function CtaButton({
       <span className="min-w-0 py-1.5 leading-snug">{children}</span>
       <span
         className={cn(
-          "grid size-10 shrink-0 place-items-center overflow-hidden rounded-full transition-transform duration-300 group-hover:scale-105",
+          "grid size-10 shrink-0 place-items-center overflow-hidden rounded-lg transition-transform duration-300 group-hover:scale-105",
           variant === "ink" && "bg-primary text-primary-foreground",
           variant === "brand" && "bg-foreground text-background",
           variant === "light" && "bg-foreground text-background",

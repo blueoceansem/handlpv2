@@ -10,6 +10,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { motion, useReducedMotion } from "motion/react";
+import { Fragment } from "react";
 
 import { CtaButton, Reveal, TiltCard } from "../ui";
 
@@ -87,7 +88,7 @@ export function Features() {
           {FEATURES.map((f, i) => (
             <Reveal key={f.title} delay={0.06 * (i % 4)} className="h-full">
               <TiltCard className="h-full">
-                <article className="group relative flex h-full flex-col overflow-hidden rounded-3xl border border-border bg-card p-6 shadow-card transition-colors duration-300 hover:border-primary/60">
+                <article className="group relative flex h-full flex-col overflow-hidden rounded-xl border border-border bg-card p-6 shadow-card transition-colors duration-300 hover:border-primary/60">
                   <span
                     aria-hidden="true"
                     className="absolute -top-16 -right-16 size-40 rounded-full bg-primary-soft opacity-0 blur-2xl transition-opacity duration-500 group-hover:opacity-100"
@@ -113,32 +114,36 @@ export function Features() {
         </div>
 
         <Reveal className="mt-10 sm:mt-14">
-          <div className="relative overflow-hidden rounded-[2rem] bg-brand px-6 py-10 text-primary-foreground shadow-soft sm:rounded-[2.5rem] sm:px-12 sm:py-14">
+          <div className="relative overflow-hidden rounded-xl bg-brand px-6 py-10 text-primary-foreground shadow-soft sm:rounded-2xl sm:px-12 sm:py-14">
             <div
               aria-hidden="true"
               style={{ ["--rings-color" as string]: "var(--background)", ["--rings-x" as string]: "100%", ["--rings-y" as string]: "0%" }}
               className="pointer-events-none absolute inset-0 bg-rings opacity-70"
             />
-            <div className="relative grid items-center gap-8 lg:grid-cols-[1.4fr_auto]">
-              <p className="text-xl leading-snug font-semibold tracking-tight text-balance sm:text-3xl sm:leading-snug">
+            <div className="relative grid items-center gap-8 xl:grid-cols-[minmax(0,1fr)_auto]">
+              <p className="text-xl leading-[1.85] font-semibold tracking-tight sm:text-3xl sm:leading-[1.85]">
                 A Handi não espera você procurar o problema: ela{" "}
                 {VERBS.map((verb, i) => (
-                  <span key={verb}>
-                    <motion.span
-                      initial={reduce ? false : { backgroundSize: "0% 100%" }}
-                      whileInView={{ backgroundSize: "100% 100%" }}
-                      viewport={{ once: true, margin: "0px 0px -20% 0px" }}
-                      transition={{ duration: 0.5, delay: 0.3 + i * 0.28, ease: "easeOut" }}
-                      className="rounded-lg bg-linear-to-r from-foreground to-foreground box-decoration-clone bg-no-repeat px-2 py-0.5 text-background"
-                    >
-                      {verb}
-                    </motion.span>
-                    {i < VERBS.length - 1 ? ", " : " "}
-                  </span>
+                  <Fragment key={verb}>
+                    <span className="inline-block whitespace-nowrap">
+                      <motion.span
+                        initial={reduce ? false : { backgroundSize: "0% 100%" }}
+                        whileInView={{ backgroundSize: "100% 100%" }}
+                        viewport={{ once: true, margin: "0px 0px -20% 0px" }}
+                        transition={{ duration: 0.5, delay: 0.3 + i * 0.28, ease: "easeOut" }}
+                        className="inline-block rounded-md bg-linear-to-r from-foreground to-foreground bg-no-repeat px-2 py-1 leading-tight text-background"
+                      >
+                        {verb}
+                      </motion.span>
+                      {i < VERBS.length - 1 ? "," : null}
+                    </span>{" "}
+                  </Fragment>
                 ))}
                 e coloca sua equipe em ação.
               </p>
-              <CtaButton>Quero um cérebro comercial para vender mais</CtaButton>
+              <div className="justify-self-start">
+                <CtaButton>Conhecer a Handi</CtaButton>
+              </div>
             </div>
           </div>
         </Reveal>
