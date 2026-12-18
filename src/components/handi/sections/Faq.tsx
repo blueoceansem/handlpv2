@@ -53,7 +53,7 @@ export function Faq() {
                 className="group rounded-[6px] border border-border bg-card px-5 shadow-card transition-colors data-[state=open]:border-primary/50 sm:px-7"
               >
                 <AccordionPrimitive.Header>
-                  <AccordionPrimitive.Trigger className="grid w-full cursor-pointer grid-cols-[minmax(0,1fr)_auto] items-center gap-4 py-5 text-left text-base font-semibold max-sm:grid-cols-1 max-sm:justify-items-center max-sm:gap-2 max-sm:text-center tracking-tight sm:text-lg">
+                  <AccordionPrimitive.Trigger className="grid w-full cursor-pointer grid-cols-[minmax(0,1fr)_auto] items-center gap-4 py-5 text-left text-base font-semibold tracking-tight sm:text-lg">
                     <span className="min-w-0">{item.q}</span>
                     <span className="grid size-9 shrink-0 place-items-center rounded-full bg-secondary text-foreground transition-all duration-300 group-data-[state=open]:rotate-45 group-data-[state=open]:bg-brand group-data-[state=open]:text-primary-foreground">
                       <Plus className="size-4" />
