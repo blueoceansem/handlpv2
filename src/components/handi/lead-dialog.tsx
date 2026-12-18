@@ -262,7 +262,7 @@ function LeadForm({ onClose }: { onClose: () => void }) {
                     invalid={invalid}
                     autoFocus
                   />
-                  <SubmitButton>Continue</SubmitButton>
+                  <SubmitButton>Continuar</SubmitButton>
                 </form>
               ) : null}
 
@@ -310,7 +310,7 @@ function LeadForm({ onClose }: { onClose: () => void }) {
                     </p>
                   ) : null}
                   <SubmitButton pending={mutation.isPending}>
-                    Solicite sua demo
+                    Solicitar minha demonstração
                   </SubmitButton>
                 </form>
               ) : null}

@@ -45,7 +45,7 @@ export function FinalCta() {
               </div>
             </Reveal>
             <Reveal delay={0.15} className="mt-7">
-              <CtaButton>Agende sua demo</CtaButton>
+              <CtaButton>Agendar demo</CtaButton>
             </Reveal>
           </div>
 
@@ -54,13 +54,13 @@ export function FinalCta() {
               style={reduce ? {} : { rotateX, rotateY }}
               className="relative preserve-3d lg:-mr-24"
             >
-              <motion.div style={reduce ? {} : { y: backY, z: -60 }} className="ml-auto w-[88%] max-sm:mx-auto">
+              <motion.div style={reduce ? {} : { y: backY, z: -60 }} className="ml-auto w-[88%]">
                 <DeviceFrame
                   src={produtosShot.url}
                   alt="Tela da Handi com análise de procedimentos e atendimentos por período"
                 />
               </motion.div>
-              <motion.div style={reduce ? {} : { y: frontY, z: 50 }} className="-mt-[30%] w-[84%] max-sm:mx-auto">
+              <motion.div style={reduce ? {} : { y: frontY, z: 50 }} className="-mt-[30%] w-[84%]">
                 <DeviceFrame
                   src={faturamentoShot.url}
                   alt="Tela da Handi com o faturamento da clínica por período"
